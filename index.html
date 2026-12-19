@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Haytham ZYADNI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header id="accueil">
+    <figure class="photo-profil">
+      <img src="images\avatar.jpg" alt="Photo de Haytham ZYADNI">
+      <figcaption>Haytham ZYADNI</figcaption>
+    </figure>
+
+    <h1>Haytham ZYADNI</h1>
+    <p>Étudiant en Génie Biomédical — UM6SS / ESM6ISS (Dakhla)</p>
+
+    <tr>
+      <a href="#apropos">À propos</a> |
+      <a href="#competences">Compétences</a> |
+      <a href="#parcours">Parcours</a> |
+      <a href="#projets">Projets</a> |
+      <a href="#langues">Langues</a> |
+      <a href="#loisirs">Loisirs</a> |
+      <a href="#contact">Contact</a>
+    </tr>
+
+    <p><a href="documents/cv.pdf" download>Télécharger mon CV (PDF)</a></p>
+  </header>
+
+  <main>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>
+        Étudiant en Génie Biomédical issu d'un parcours en génie électrique (EST).
+        Je m'intéresse à la maintenance hospitalière et à l'imagerie médicale.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <dl>
+        <dt>Génie biomédical</dt>
+        <dd>Maintenance préventive et suivi des équipements médicaux.</dd>
+
+        <dt>Électronique &amp; Simulation</dt>
+        <dd>Proteus Design Suite et MATLAB/Simulink.</dd>
+
+        <dt>Réseaux &amp; Web</dt>
+        <dd>Cisco Packet Tracer (VLSM, Routage), HTML et CSS.</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section id="parcours">
+      <h2>Formation et expériences</h2>
+      <dl>
+        <dt>En cours — ESM6ISS / UM6SS</dt>
+        <dd>Cycle ingénieur en Génie Biomédical (Dakhla).</dd>
+
+        <dt>08/2026 – 09/2026 — Hôpital militaire Hassan 2 -LAAYOUNE</dt>
+        <dd>Stage au service biomédical </dd>
+
+        <dt>04/2025 – 06/2025 — Conserveries RIO DE ORO</dt>
+        <dd>Stage technique en électrotechnique et remise en état d'armoires.</dd>
+
+        <dt>07/2024 – 08/2024 — SARGUS (EST)</dt>
+        <dd>Stage d'initiation en électronique et systèmes.</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article class="carte">
+          <h3>Projets électroniques &amp; Arduino</h3>
+          <p>Conception de montages avec capteurs, acquisition de signaux et prototypage sur cartes Arduino.</p>
+          <p><strong>Outils :</strong> Arduino, capteurs, Proteus Design Suite.</p>
+        </article>
+
+        <article class="carte">
+          <h3>Réseau VLSM / NAT — Packet Tracer</h3>
+          <p>Découpage en sous-réseaux VLSM, configuration du NAT statique et tests de routage entre segments.</p>
+          <p><strong>Outils :</strong> Cisco Packet Tracer, IOS.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="langues">
+      <h2>Langues</h2>
+      <dl>
+        <dt>Arabe</dt>
+        <dd>Langue maternelle.</dd>
+
+        <dt>Français</dt>
+        <dd>Niveau avancé (C1)</dd>
+
+        <dt>Anglais</dt>
+        <dd>Niveau avancé (C1).</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section id="loisirs">
+      <h2>Centres d'intérêt</h2>
+      <dl>
+        <dt>Sport</dt>
+        <dd>Football.</dd>
+		<dd>Volleyball.</dd>
+		<dd>Billiardo.</dd>
+
+        <dt>Logiciels maitrisés</dt>
+        <dd>Adobe</dd>
+		<dd>Office</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>E-mail : <a href="mailto:haytham.zyadni15@gmail.com">haytham.zyadni15@gmail.com</a></p>
+
+      <form action="mailto:haytham.zyadni15@gmail.com" method="post" enctype="text/plain">
+        <label for="nom">Nom</label>
+        <input id="nom" name="nom" type="text" required>
+
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Haytham ZYADNI — CV en ligne</p>
+  </footer>
+
+</body>
+
+</html>
